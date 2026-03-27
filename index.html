@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProFlow Plumbing | Expert Plumbing Services 24/7</title>
+    <meta name="description" content="Professional plumbing services available 24/7. Emergency repairs, installations, drain cleaning & more. Licensed & insured plumbers. Call now for a free quote!">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="top-info">
+                        <span><i class="bi bi-geo-alt-fill"></i> Serving Greater Metropolitan Area</span>
+                        <span class="ms-3"><i class="bi bi-clock-fill"></i> Open 24/7</span>
+                    </div>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="top-contact">
+                        <a href="tel:+15551234567"><i class="bi bi-telephone-fill"></i> (555) 123-4567</a>
+                        <a href="mailto:info@proflowplumbing.com" class="ms-3"><i class="bi bi-envelope-fill"></i> info@proflowplumbing.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo-icon"><i class="bi bi-droplet-fill"></i></div>
+                <div class="logo-text">
+                    <span class="logo-main">ProFlow</span>
+                    <span class="logo-sub">Plumbing</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-emergency" href="tel:+15551234567">
+                            <i class="bi bi-telephone-fill"></i> Emergency
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="hero-badge">
+                        <i class="bi bi-shield-check"></i> Licensed & Insured
+                    </div>
+                    <h1 class="hero-title">Expert Plumbing Services <span class="highlight">24/7</span></h1>
+                    <p class="hero-description">Fast, reliable, and affordable plumbing solutions for your home and business. Our certified technicians are ready to tackle any plumbing emergency.</p>
+                    <div class="hero-features">
+                        <div class="feature"><i class="bi bi-check-circle-fill"></i> Same Day Service</div>
+                        <div class="feature"><i class="bi bi-check-circle-fill"></i> Upfront Pricing</div>
+                        <div class="feature"><i class="bi bi-check-circle-fill"></i> 100% Satisfaction</div>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary btn-lg">
+                            <i class="bi bi-calendar-check"></i> Get Free Quote
+                        </a>
+                        <a href="tel:+15551234567" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-telephone"></i> Call Now
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="hero-form-card">
+                        <div class="form-header">
+                            <h3><i class="bi bi-lightning-charge-fill"></i> Emergency? Call Now!</h3>
+                            <p>Get a free estimate in minutes</p>
+                        </div>
+                        <form id="quickQuoteForm">
+                            <div class="mb-3">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" placeholder="John Smith" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" placeholder="(555) 000-0000" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Service Needed</label>
+                                <select class="form-select" required>
+                                    <option value="">Select a service</option>
+                                    <option>Emergency Repair</option>
+                                    <option>Drain Cleaning</option>
+                                    <option>Water Heater</option>
+                                    <option>Pipe Repair</option>
+                                    <option>Installation</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="2" placeholder="Describe your issue..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i class="bi bi-send-fill"></i> Request Callback
+                            </button>
+                        </form>
+                        <div class="form-footer">
+                            <i class="bi bi-shield-lock"></i> Your information is secure
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="white"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust Badges Section -->
+    <section class="trust-badges py-4">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="trust-item text-center">
+                        <i class="bi bi-award-fill"></i>
+                        <h5>Licensed & Certified</h5>
+                        <p>State Certified Plumbers</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="trust-item text-center">
+                        <i class="bi bi-clock-history"></i>
+                        <h5>24/7 Availability</h5>
+                        <p>Emergency Services</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="trust-item text-center">
+                        <i class="bi bi-cash-stack"></i>
+                        <h5>Upfront Pricing</h5>
+                        <p>No Hidden Fees</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="trust-item text-center">
+                        <i class="bi bi-shield-check"></i>
+                        <h5>Guaranteed Work</h5>
+                        <p>1 Year Warranty</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Our Services</span>
+                <h2 class="section-title">Comprehensive Plumbing Solutions</h2>
+                <p class="section-description">From minor repairs to major installations, we've got you covered</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-droplet"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Emergency Repairs</h4>
+                            <p>24/7 emergency plumbing services for burst pipes, leaks, and urgent issues.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-water"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Drain Cleaning</h4>
+                            <p>Professional drain cleaning and unclogging services for all types of drains.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-thermometer-half"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Water Heaters</h4>
+                            <p>Installation, repair, and maintenance of tank and tankless water heaters.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-pipe"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Pipe Repair & Replacement</h4>
+                            <p>Expert pipe repair, repiping, and leak detection services.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Commercial Plumbing</h4>
+                            <p>Full-service commercial plumbing for businesses and industrial facilities.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="bi bi-faucet"></i>
+                        </div>
+                        <div class="service-content">
+                            <h4>Fixture Installation</h4>
+                            <p>Installation of sinks, faucets, toilets, showers, and all plumbing fixtures.</p>
+                            <a href="#contact" class="service-link">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="#contact" class="btn btn-primary btn-lg">
+                    <i class="bi bi-calendar-check"></i> Schedule a Service
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="why-image">
+                        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=800" alt="Professional Plumber" class="img-fluid rounded-4">
+                        <div class="experience-box">
+                            <span class="years">15+</span>
+                            <span class="text">Years of<br>Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="why-content">
+                        <span class="section-subtitle">Why Choose Us</span>
+                        <h2 class="section-title">The ProFlow Difference</h2>
+                        <p class="why-text">We've built our reputation on quality workmanship, honest pricing, and exceptional customer service. When you choose ProFlow, you're choosing peace of mind.</p>
+                        
+                        <div class="why-features">
+                            <div class="why-feature-item">
+                                <div class="feature-icon">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Expert Technicians</h5>
+                                    <p>All our plumbers are licensed, background-checked, and continuously trained.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="why-feature-item">
+                                <div class="feature-icon">
+                                    <i class="bi bi-stopwatch-fill"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Fast Response Time</h5>
+                                    <p>We arrive on time, every time. Emergency services available 24/7.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="why-feature-item">
+                                <div class="feature-icon">
+                                    <i class="bi bi-cash-coin"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Transparent Pricing</h5>
+                                    <p>No hidden fees or surprises. Get upfront pricing before any work begins.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="why-feature-item">
+                                <div class="feature-icon">
+                                    <i class="bi bi-patch-check-fill"></i>
+                                </div>
+                                <div class="feature-text">
+                                    <h5>Satisfaction Guaranteed</h5>
+                                    <p>100% satisfaction guarantee on all our work with a 1-year warranty.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stat-item text-center">
+                        <div class="stat-icon"><i class="bi bi-emoji-smile-fill"></i></div>
+                        <h3 class="counter" data-target="15000">0</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-item text-center">
+                        <div class="stat-icon"><i class="bi bi-tools"></i></div>
+                        <h3 class="counter" data-target="25000">0</h3>
+                        <p>Jobs Completed</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-item text-center">
+                        <div class="stat-icon"><i class="bi bi-calendar-check-fill"></i></div>
+                        <h3 class="counter" data-target="15">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-item text-center">
+                        <div class="stat-icon"><i class="bi bi-star-fill"></i></div>
+                        <h3 class="counter" data-target="4.9">0</h3>
+                        <p>Rating Score</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2" data-aos="fade-left">
+                    <div class="about-images">
+                        <div class="about-img-main">
+                            <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600" alt="Plumbing Work" class="img-fluid rounded-4">
+                        </div>
+                        <div class="about-img-sub">
+                            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=400" alt="Team" class="img-fluid rounded-4">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1" data-aos="fade-right">
+                    <div class="about-content">
+                        <span class="section-subtitle">About ProFlow</span>
+                        <h2 class="section-title">Your Trusted Plumbing Partner</h2>
+                        <p>Founded in 2009, ProFlow Plumbing has grown from a small family business to one of the most trusted plumbing companies in the region. Our commitment to excellence and customer satisfaction has earned us thousands of loyal customers.</p>
+                        <p>We believe in doing the job right the first time. That's why we use only the highest quality materials and employ the most skilled technicians in the industry.</p>
+                        
+                        <div class="about-checklist">
+                            <div class="check-item">
+                                <i class="bi bi-check-lg"></i>
+                                <span>Fully licensed and insured</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="bi bi-check-lg"></i>
+                                <span>Background-checked technicians</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="bi bi-check-lg"></i>
+                                <span>Eco-friendly solutions</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="bi bi-check-lg"></i>
+                                <span>Financing options available</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#contact" class="btn btn-primary mt-4">
+                            <i class="bi bi-chat-dots"></i> Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery Section -->
+    <section id="projects" class="projects-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Recent Projects</h2>
+                <p class="section-description">See the quality of our workmanship</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=600" alt="Project 1" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Bathroom Renovation</h5>
+                                <p>Complete plumbing overhaul</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600" alt="Project 2" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Commercial Installation</h5>
+                                <p>Office building plumbing</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600" alt="Project 3" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Water Heater Install</h5>
+                                <p>Tankless system upgrade</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Project 4" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Kitchen Remodel</h5>
+                                <p>Full pipe replacement</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=600" alt="Project 5" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Emergency Repair</h5>
+                                <p>Burst pipe fix</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1584622412113-47c0b1d85cec?w=600" alt="Project 6" class="img-fluid">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h5>Drain Cleaning</h5>
+                                <p>Commercial property</p>
+                                <a href="#" class="btn btn-sm btn-light">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-description">Real reviews from real customers</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"ProFlow saved us during a major leak emergency. They arrived within 30 minutes and fixed the problem quickly. Professional, courteous, and fairly priced!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Customer" class="author-img">
+                            <div class="author-info">
+                                <h5>Robert Mitchell</h5>
+                                <span>Homeowner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="testimonial-text">"We've used ProFlow for all our commercial properties. Their team is reliable, efficient, and always delivers quality work. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100" alt="Customer" class="author-img">
+                            <div class="author-info">
+                                <h5>Sarah Johnson</h5>
+                                <span>Property Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p class="testimonial-text">"They installed our new tankless water heater and did an amazing job. Clean work, explained everything, and the price was exactly as quoted."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100" alt="Customer" class="author-img">
+                            <div class="author-info">
+                                <h5>Michael Chen</h5>
+                                <span>Business Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Pricing</span>
+                <h2 class="section-title">Transparent Pricing</h2>
+                <p class="section-description">No hidden fees, no surprises</p>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Service Call</h4>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount">89</span>
+                            </div>
+                            <p>Diagnostic & Estimate</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check"></i> Full system inspection</li>
+                            <li><i class="bi bi-check"></i> Written estimate</li>
+                            <li><i class="bi bi-check"></i> Expert diagnosis</li>
+                            <li><i class="bi bi-check"></i> Upfront pricing</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-primary w-100">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h4>Drain Cleaning</h4>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount">149</span>
+                            </div>
+                            <p>Starting Price</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check"></i> Professional snaking</li>
+                            <li><i class="bi bi-check"></i> Hydro jetting available</li>
+                            <li><i class="bi bi-check"></i> Camera inspection</li>
+                            <li><i class="bi bi-check"></i> 90-day guarantee</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary w-100">Book Now</a>
+                    </div>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Water Heater</h4>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount">899</span>
+                            </div>
+                            <p>Installation</p>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="bi bi-check"></i> Tank & tankless options</li>
+                            <li><i class="bi bi-check"></i> Removal of old unit</li>
+                            <li><i class="bi bi-check"></i> Permit handling</li>
+                            <li><i class="bi bi-check"></i> 6-year warranty</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline-primary w-100">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4" data-aos="fade-up">
+                <p class="pricing-note"><i class="bi bi-info-circle"></i> All prices are estimates. Final pricing depends on the scope of work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="faq-header">
+                        <span class="section-subtitle">FAQ</span>
+                        <h2 class="section-title">Frequently Asked Questions</h2>
+                        <p>Can't find the answer you're looking for? Feel free to contact us directly.</p>
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="bi bi-chat-dots"></i> Contact Us
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Do you offer emergency plumbing services?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We offer 24/7 emergency plumbing services. Whether it's a burst pipe, severe leak, or any urgent issue, our team is ready to respond quickly. Call our emergency line at (555) 123-4567 anytime.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    How much do you charge for a service call?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our standard service call is $89, which includes a full inspection and written estimate. This fee is waived if you proceed with the recommended repairs. We always provide upfront pricing with no hidden fees.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Are your plumbers licensed and insured?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! All our technicians are fully licensed, bonded, and insured. They undergo rigorous background checks and continuous training to ensure they provide the highest quality service.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Do you offer any warranties on your work?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we stand behind our work with a 1-year warranty on all labor and parts. For water heater installations, we offer extended warranties up to 6 years. Your satisfaction is guaranteed.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    What areas do you serve?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We serve the entire Greater Metropolitan Area and surrounding suburbs within a 50-mile radius. Contact us to confirm service availability in your specific location.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="cta-box" data-aos="zoom-in">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2>Need Emergency Plumbing Service?</h2>
+                        <p>Our team is available 24/7 to handle any plumbing emergency. Call us now for immediate assistance!</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                        <a href="tel:+15551234567" class="btn btn-light btn-lg">
+                            <i class="bi bi-telephone-fill"></i> (555) 123-4567
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5" data-aos="fade-up">
+                <span class="section-subtitle">Contact Us</span>
+                <h2 class="section-title">Get Your Free Quote</h2>
+                <p class="section-description">Fill out the form below and we'll get back to you within 24 hours</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-right">
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h5>Our Location</h5>
+                                <p>123 Plumbing Street<br>Metropolitan City, ST 12345</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h5>Phone Number</h5>
+                                <p><a href="tel:+15551234567">(555) 123-4567</a><br><small>Emergency: 24/7</small></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-envelope-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h5>Email Address</h5>
+                                <p><a href="mailto:info@proflowplumbing.com">info@proflowplumbing.com</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h5>Working Hours</h5>
+                                <p>Mon - Fri: 8AM - 6PM<br>Sat - Sun: 9AM - 4PM<br><strong>Emergency: 24/7</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-8" data-aos="fade-left">
+                    <div class="contact-form-wrapper">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" placeholder="John Smith" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-control" placeholder="(555) 000-0000" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" placeholder="john@example.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Service Type *</label>
+                                    <select class="form-select" required>
+                                        <option value="">Select a service</option>
+                                        <option>Emergency Repair</option>
+                                        <option>Drain Cleaning</option>
+                                        <option>Water Heater</option>
+                                        <option>Pipe Repair</option>
+                                        <option>Fixture Installation</option>
+                                        <option>Commercial Service</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Address</label>
+                                    <input type="text" class="form-control" placeholder="Your address">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message *</label>
+                                    <textarea class="form-control" rows="4" placeholder="Describe your plumbing issue..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">
+                                        <i class="bi bi-send-fill"></i> Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <i class="bi bi-droplet-fill"></i>
+                            <div>
+                                <span class="logo-main">ProFlow</span>
+                                <span class="logo-sub">Plumbing</span>
+                            </div>
+                        </div>
+                        <p>Your trusted partner for all plumbing needs. Available 24/7 for emergencies. Licensed, insured, and committed to excellence.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#"><i class="bi bi-youtube"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#projects">Projects</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links">
+                        <h5>Services</h5>
+                        <ul>
+                            <li><a href="#">Emergency Repairs</a></li>
+                            <li><a href="#">Drain Cleaning</a></li>
+                            <li><a href="#">Water Heaters</a></li>
+                            <li><a href="#">Pipe Repair</a></li>
+                            <li><a href="#">Commercial</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <div class="footer-contact">
+                        <h5>Contact Info</h5>
+                        <p><i class="bi bi-geo-alt-fill"></i> 123 Plumbing Street, City, ST 12345</p>
+                        <p><i class="bi bi-telephone-fill"></i> <a href="tel:+15551234567">(555) 123-4567</a></p>
+                        <p><i class="bi bi-envelope-fill"></i> <a href="mailto:info@proflowplumbing.com">info@proflowplumbing.com</a></p>
+                        <p><i class="bi bi-clock-fill"></i> 24/7 Emergency Service</p>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="footer-divider">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="copyright">&copy; 2024 ProFlow Plumbing. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
